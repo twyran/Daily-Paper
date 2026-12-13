@@ -1,8 +1,9 @@
 name: Weekly Foundation Papers
 
 on:
-  schedule:
-    - cron: "17 2 * * 6"
+  # Automatic delivery paused; uncomment the schedule below to resume.
+  #schedule:
+  #  - cron: "17 2 * * 6"
   workflow_dispatch:
     inputs:
       exclude_ids:
